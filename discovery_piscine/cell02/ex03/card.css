@@ -1,0 +1,85 @@
+body {
+    display: flex; /* active flexbox */
+    justify-content: center; /* centre horizontalement */
+    align-items: center; /* centre verticalement */ 
+}
+
+.card {
+    display: flex; /* active flexbox */
+    justify-content: center; /* centre horizontalement */
+    align-items: center; /* centre verticalement */ 
+
+    /*border-radius: 10px ;*/ /* mets les bords arrondis */
+    width: 250px;
+    /*background-color:lightgrey; */
+    border-style: none;
+    border-color: lightgrey;
+    box-shadow: 5px 5px 5px 5px lightgrey;
+}
+
+/*table {
+    display: block;
+}*/
+
+td{
+    text-align: center;
+    justify-content: center; /* centre horizontalement */
+}
+
+h1{
+    text-align: center;
+}
+
+.profil{
+    width: 100%;
+}
+.logo{
+    width: 50px;
+    height: 50px;
+}
+.td1{
+    font-size: xx-large;
+    font-family: Georgia;
+    height: 35px;
+}
+.td2{
+    font-size: larger;
+    font-family: Tahoma;
+    color: purple;
+    height: 35px;
+}
+.td3{
+    font-size: normal;
+    font-family: Georgia;
+    color: grey;
+    height: 25px;
+}
+button{
+    background-color: black;
+    
+    padding: 15px;
+    border: none;
+    cursor: pointer;
+    color: white;
+    width: 100%;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: gray;
+}
+
+
+.a1 {
+/*    text-align: center; */
+    font-size: xx-large;
+    color: black;
+    text-shadow: 2px 2px 5px black; /* ← lisible sur toute image */
+}
+
+.a2 {
+    font-size: xx-large;
+    color: white;
+    text-shadow: 2px 2px 5px black; /* ← lisible sur toute image */
+}
+

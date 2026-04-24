@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="background.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+
+<style>
+
+ #ballon {
+        background-color: red;
+        border-radius: 50%;
+        width: 200px;
+        height: 200px;
+    }
+</style>
+
+<body>
+
+     <div id="ballon" onmouseleave=out()> </div>
+
+
+    <script>
+
+    bal = document.getElementById("ballon") ;
+    const color1 = "rgb(255, 0, 0)"; /* red */
+    const color2 = "rgb(0, 128, 0)"; /* green */
+    const color3 = "rgb(0, 0, 255)"; /* blue */
+
+    /* on peut mettre aussi onclick dans le div comme pour onmouseleave */
+    bal.addEventListener("click", clic) ; 
+        
+
+    function clic() {
+
+        let i = bal.offsetWidth;
+        if (i < 420) { 
+            bal.style.width = (i + 10) + "px";
+            bal.style.height = (i + 10) + "px";    
+        } else {
+            bal.style.width = "200px";
+            bal.style.height = "200px";    
+        }
+
+        let coloractuelle = getComputedStyle(bal).backgroundColor;
+        
+        // console.log(coloractuelle) ;
+
+        switch(coloractuelle) {
+            case color1 :
+                bal.style.backgroundColor = color2 ;     
+                break;
+            case color2 :
+                bal.style.backgroundColor = color3 ;     
+                break;
+            case  color3 :
+                bal.style.backgroundColor = color1 ;     
+                break;
+        }
+    }
+
+
+    function out() {
+
+        let i = bal.offsetWidth;
+        if (i > 200) { 
+            bal.style.width = (i - 5) + "px";
+            bal.style.height = (i - 5) + "px";    
+        } else {
+            bal.style.width = "200px";
+            bal.style.height = "200px";    
+        }
+
+        let coloractuelle = getComputedStyle(bal).backgroundColor;
+         switch(coloractuelle) {
+            case color1 :
+                bal.style.backgroundColor = color3 ;     
+                break;
+            case color2 :
+                bal.style.backgroundColor = color1 ;     
+                break;
+            case  color3 :
+                bal.style.backgroundColor = color2 ;     
+                break;
+        }
+    }
+
+    </script>
+
+
+   
+
+
+</body>
+</html>
+
+

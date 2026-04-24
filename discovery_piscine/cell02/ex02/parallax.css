@@ -1,0 +1,43 @@
+
+
+body {
+    margin: 0;
+    height: 100%;
+}
+
+.parallax{
+    height: 100vh;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+
+    /* Centre le message */
+    display: flex; /* active flexbox */
+    justify-content: center; /* centre horizontalement */
+    align-items: center; /* centre verticalement */
+}
+
+.ecran1 {
+    background-image: url("images/image1.jpg");
+}
+
+.ecran2 {
+    background-color: black;
+}
+
+.ecran3 {
+    background-image: url("images/image2.jpeg");
+}
+
+.a1 {
+/*    text-align: center; */
+    font-size: xx-large;
+    color: black;
+    text-shadow: 2px 2px 5px black; /* ← lisible sur toute image */
+}
+
+.a2 {
+    font-size: xx-large;
+    color: white;
+    text-shadow: 2px 2px 5px black; /* ← lisible sur toute image */
+}

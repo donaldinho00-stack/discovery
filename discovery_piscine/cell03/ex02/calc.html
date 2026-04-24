@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+
+input {
+  size: 30;
+}  
+
+div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}  
+
+</style>
+
+<body>
+
+    <div>
+            <input  type="text"  id="nb1"  name="nb1" minlength="1"/>
+
+            <select name="ope" id="ope">
+            <option value="plus">+</option>
+            <option value="moins">-</option>
+            <option value="fois">*</option>
+            <option value="div">/</option>
+            <option value="mod">%</option>
+            </select>
+
+            <input
+            type="text"
+            id="nb2"
+            name="nb2" 
+            minlength="1"
+            />
+
+            <input type="submit" id="res" value="Try me!" onclick="affich_res()"/>
+    <div>
+
+    <script>
+        function verif_res() {
+            let nb1 = Number(document.getElementById("nb1").value) ;
+            let nb2 = Number(document.getElementById("nb2").value) ;
+            let op = document.getElementById("ope").value ;
+
+            if (nb2 === 0 && (op === "div" || op === "mod")) { 
+                return "It's over 9000!" ;
+            } else if (!Number.isInteger(nb1) || !Number.isInteger(nb2)) {
+                return "Error :(" ; 
+            } else if (!isNaN(nb1) && !isNaN(nb2)) {
+                switch(op) {
+                    case("plus") : return nb1 + nb2 ;
+                    case("moins") : return nb1 - nb2 ;
+                    case("fois") : return nb1 * nb2 ;
+                    case("div") : return nb1 / nb2 ;
+                    case("mod") : return nb1 % nb2 ;
+                }
+            } else {
+                return "Error :(" ;
+            }
+        }
+
+        function affich_res(){
+            let resultat = verif_res()
+            alert  (resultat) ;
+            console.log(resultat) ;   
+        } 
+
+        // alert
+        setInterval(() => {alert  ("Please, use me...") ;}, 30000); 
+    </script>
+
+
+</body>
+</html>
